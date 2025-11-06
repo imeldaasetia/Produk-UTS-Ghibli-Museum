@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>"Future Boy Conan" - Ghibli Museum</title>
+    <link rel="icon" href="https://www.ghibli-museum.jp/en/img/ticket.png">
+    <link rel="stylesheet" href="UTS.css">
+</head>
+<body>
+  <script src="UTS.js"></script>
+<nav>
+  <div class="nav-logo">
+    <img src="https://www.ghibli-museum.jp/en/img/ticket.png" alt="logo">
+  </div>
+  <a href="index.html">Home</a>
+  <div class="dropdown">
+    <button class="dropbtn" type="button">About ▾</button>
+    <div class="dropdown-content">
+      <a href="UTS_about.html">The Museum</a>
+      <a href="UTS_exhibition.html">Exhibition</a>
+      <a href="UTS_direction.html">Directions & Accessibility</a>
+    </div>
+  </div>
+  <a href="UTS_gallery.html">Gallery</a>
+  <a href="UTS_registration.html">Registration</a>
+  <a href="UTS_contact.html">Contact</a>
+</nav>
+<header class="home">
+  <h1>Exhibition</h1>
+  <p>Explore rotating exhibitions that bring Studio Ghibli's stories and characters to life</p>
+  <br>
+</header>
+  <div class="main">
+    <h1>"Future Boy Conan"</h1>
+    <h3>Started on May 28, 2022</h3>
+    <hr>
+      <div class="foto">
+        <img src="https://www.ghibli-museum.jp/en/images/20220905konan_poster.jpg" alt="">
+        <p>One of the characteristics of the works of film director Hayao Miyazaki is that "when you finish watching them, you find yourself a little more energized than before". <br><br>Drawn into a vivid world of the protagonist, the film evokes the wishes and longings that are hidden within the viewer. The exhilaration brought about by the boldness of a story set in an unrealistic fictional world, which makes it all the more relaxing and enjoyable, is exactly the source of that rejuvenating energy. <br><br>Manga films, in which the viewer becomes the protagonist of the story and feels like he or she is fully moving around in an absurd world created by imagination, are the origin and basis of Hayao Miyazaki's work. <br><br>This aspect is most strongly expressed in Hayao Miyazaki's first directorial debut, the animated television series "Future Boy Conan" (1978). <br><br>This exhibition explores the charm of manga films in the 26 episodes in two galleries, presenting the story, machinery, design materials and imageboards drawn during the creative process to unravel the fascination. <br><br>The 13-hour-long program is a "fun and entertaining animation" made to look like a single movie. We would be delighted if you could experience in the exhibition room the moment when the source of energy turns into a step towards the future.</p>
+        <button onclick="window.location.href='UTS_exhibition.html'">Go Back</button>
+      </div>
+    </div>
+<footer>
+  <div id="tokyo-clock">Tokyo Time: <span id="tokyo"></span></div>
+  <script>
+  function updateTokyoTime() {
+    const now = new Date();
+  document.getElementById("tokyo").innerText = now.toLocaleTimeString("ja-JP", {
+    timeZone: "Asia/Tokyo",});
+  }
+  setInterval(updateTokyoTime, 1000);
+  updateTokyoTime();
+  </script>
+  <p>&copy; 2025 Ghibli Museum | Imelda Setia Putri</p>
+</footer>
+</body>
+</html>

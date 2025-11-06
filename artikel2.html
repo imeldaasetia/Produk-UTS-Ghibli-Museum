@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>"The Boy and the Heron Part 3: Background Art" - Ghibli Museum</title>
+    <link rel="icon" href="https://www.ghibli-museum.jp/en/img/ticket.png">
+    <link rel="stylesheet" href="UTS.css">
+</head>
+<body>
+  <script src="UTS.js"></script>
+<nav>
+  <div class="nav-logo">
+    <img src="https://www.ghibli-museum.jp/en/img/ticket.png" alt="logo">
+  </div>
+  <a href="index.html">Home</a>
+  <div class="dropdown">
+    <button class="dropbtn" type="button">About ▾</button>
+    <div class="dropdown-content">
+      <a href="UTS_about.html">The Museum</a>
+      <a href="UTS_exhibition.html">Exhibition</a>
+      <a href="UTS_direction.html">Directions & Accessibility</a>
+    </div>
+  </div>
+  <a href="UTS_gallery.html">Gallery</a>
+  <a href="UTS_registration.html">Registration</a>
+  <a href="UTS_contact.html">Contact</a>
+</nav>
+<header class="home">
+  <h1>Exhibition</h1>
+  <p>Explore rotating exhibitions that bring Studio Ghibli's stories and characters to life</p>
+  <br>
+</header>
+  <div class="main">
+    <h1>"The Boy and the Heron Part 3: Background Art"</h1>
+    <h3>Started on November 23, 2024</h3>
+    <hr>
+    <div class="foto">
+      <img src="https://www.ghibli-museum.jp/en/images/kimitatihadouikiruka3kouki.jpg" alt="">
+      <p>"Background Art" is the finale of a three-part exhibition featuring the hand-drawn drawings created for the feature-length animated film "The Boy and the Heron." <br><br>If it is the animation (drawing) that brings the characters to life, then it is the background art that creates the world in which the characters live. After the layout of each scene is completed, background art is drawn as the base material for setting up the look on screen. <br><br>In recent years, the use of digital tools has also increased in drawing background art. However, hand painting on paper cannot be drawn identically twice. Furthermore, while pencil drawings can be corrected with an eraser, it is not easy to erase a ground coat of paint after it has been applied. When you think about this, you realize how unique background art is in the animation process. <br><br>Director Hayao Miyazaki has always said.", The quality of a film is decided by the background arts." Beautiful, rich screens cannot be created without the power of background art. <br><br>The light, shadows, and rich hues of these worlds are created by the interplay of hand work, paper, paint and water. That is the world brought to life by hand-drawn background art. <br><br>The background art of "The Boy and the Heron" was drawn by a relatively small number of art staff. Please take a look at the fruits of their skills and artistry. <br><br>≪Notice of Extension of Part 3 Exhibition Period≫ <br>Part 3 of this exhibition, "Background Art," will be extended from the initially planned 6-months to 1 year, and some of the background art will be replaced in the first and second halves of the exhibition. <br><br>Please take this opportunity to enjoy the various artworks of "The Boy and the Heron" in Ghibli Museum, Mitaka.</p>
+      <button onclick="window.location.href='UTS_exhibition.html'">Go Back</button>
+    </div>
+  </div>
+<footer>
+  <div id="tokyo-clock">Tokyo Time: <span id="tokyo"></span></div>
+  <script>
+  function updateTokyoTime() {
+    const now = new Date();
+  document.getElementById("tokyo").innerText = now.toLocaleTimeString("ja-JP", {
+    timeZone: "Asia/Tokyo",});
+  }
+  setInterval(updateTokyoTime, 1000);
+  updateTokyoTime();
+  </script>
+  <p>&copy; 2025 Ghibli Museum | Imelda Setia Putri</p>
+</footer>
+</body>
+</html>

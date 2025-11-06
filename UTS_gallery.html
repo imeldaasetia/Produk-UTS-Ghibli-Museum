@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Ghibli Museum</title>
+    <link rel="icon" href="https://www.ghibli-museum.jp/en/img/ticket.png">
+    <link rel="stylesheet" href="UTS.css">
+</head>
+<body>
+  <script src="UTS.js"></script>
+<nav>
+  <div class="nav-logo">
+    <img src="https://www.ghibli-museum.jp/en/img/ticket.png" alt="logo">
+  </div>
+  <a href="index.html">Home</a>
+  <div class="dropdown">
+    <button class="dropbtn" type="button">About ▾</button>
+    <div class="dropdown-content">
+      <a href="UTS_about.html">The Museum</a>
+      <a href="UTS_exhibition.html">Exhibition</a>
+      <a href="UTS_direction.html">Directions & Accessibility</a>
+    </div>
+  </div>
+  <a href="UTS_gallery.html">Gallery</a>
+  <a href="UTS_registration.html">Registration</a>
+  <a href="UTS_contact.html">Contact</a>
+</nav>
+<header class="home">
+  <h1>Gallery</h1>
+  <p>Discover the various activities and enchanting moments at the Ghibli Museum</p>
+  <br>
+</header>
+<section class="gallery"> 
+  <div class="gallery-container">
+    <div class="gallery-item">
+      <img src="https://pbs.twimg.com/media/G33GhffW8AAYXav?format=jpg&name=large" alt="My Neighbor Totoro">
+    </div>
+    <div class="gallery-item">
+      <img src="https://pbs.twimg.com/media/G33GhflWQAAH52H?format=jpg&name=large" alt="Spirited Away">
+    </div>
+    <div class="gallery-item">
+      <img src="https://pbs.twimg.com/media/G3BWs7ubwAAyODh?format=jpg&name=large" alt="Howl's Moving Castle">
+    </div>
+    <div class="gallery-item">
+      <img src="https://pbs.twimg.com/media/G3BWs71bwAQaxgr?format=jpg&name=large" alt="">
+    </div>
+    <div class="gallery-item">
+      <img src="https://pbs.twimg.com/media/G2KYARGacAA3ccM?format=jpg&name=large" alt="Kiki's Delivery Service">
+    </div>
+    <div class="gallery-item">
+      <img src="https://pbs.twimg.com/media/G2KYAQ1aIAYf0hO?format=jpg&name=large" alt="Ponyo">
+    </div>
+    <div class="gallery-item">
+      <img src="https://pbs.twimg.com/media/GFKAI3pasAAkVYT?format=jpg&name=large" alt="Ponyo">
+    </div>
+    <div class="gallery-item">
+      <img src="https://pbs.twimg.com/media/E63lKkwVcAMJjeq?format=jpg&name=large" alt="Ponyo">
+    </div>
+    <div class="gallery-item">
+      <img src="https://pbs.twimg.com/media/FK9x1kAUcAAHehx?format=jpg&name=large" alt="Ponyo">
+    </div>
+    <div class="gallery-item">
+      <img src="https://pbs.twimg.com/media/FTq3YlOaIAAZqgc?format=jpg&name=large" alt="Ponyo">
+    </div>
+    <div class="gallery-item">
+      <img src="https://pbs.twimg.com/media/FI9SPEHaUAEqGqG?format=jpg&name=4096x4096" alt="Ponyo">
+    </div>
+    <div class="gallery-item">
+      <img src="https://pbs.twimg.com/media/F093Q3racAARIxl?format=jpg&name=large" alt="Ponyo">
+    </div>
+  </div>
+</section>
+<footer>
+  <div id="tokyo-clock">Tokyo Time: <span id="tokyo"></span></div>
+  <script>
+  function updateTokyoTime() {
+    const now = new Date();
+  document.getElementById("tokyo").innerText = now.toLocaleTimeString("ja-JP", {
+    timeZone: "Asia/Tokyo",});
+  }
+  setInterval(updateTokyoTime, 1000);
+  updateTokyoTime();
+  </script>
+  <p>&copy; 2025 Ghibli Museum | Imelda Setia Putri</p>
+</footer>
+</body>
+</html>

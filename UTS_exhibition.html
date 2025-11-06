@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exhibition - Ghibli Museum</title>
+    <link rel="icon" href="https://www.ghibli-museum.jp/en/img/ticket.png">
+    <link rel="stylesheet" href="UTS.css">
+</head>
+<body>
+  <script src="UTS.js"></script>
+<nav>
+  <div class="nav-logo">
+    <img src="https://www.ghibli-museum.jp/en/img/ticket.png" alt="logo">
+  </div>
+  <a href="index.html">Home</a>
+  <div class="dropdown">
+    <button class="dropbtn" type="button">About ▾</button>
+    <div class="dropdown-content">
+      <a href="UTS_about.html">The Museum</a>
+      <a href="UTS_exhibition.html">Exhibition</a>
+      <a href="UTS_direction.html">Directions & Accessibility</a>
+    </div>
+  </div>
+  <a href="UTS_gallery.html">Gallery</a>
+  <a href="UTS_registration.html">Registration</a>
+  <a href="UTS_contact.html">Contact</a>
+</nav>
+<header class="home">
+    <h1>Exhibition</h1>
+    <p>Explore rotating exhibitions that bring Studio Ghibli's stories and characters to life</p>
+    <br>
+</header>
+    <div class="main">
+        <h1>"The Studio of Yuriko Yamawaki―Treasure from an Artist's Clutter"</h1>
+        <hr>
+        <div class="foto">
+          <img src="https://www.ghibli-museum.jp/en/images/yamawakiyurikoten_250805_350dpi.jpg" alt="">
+           <p>The Ghibli Museum, Mitaka's Saturn Theater screens two short animations based on the original works by Rieko Nakagawa and illustrated by Yuriko Yamawaki.The first one is based on the story, "Whale Hunting", from the children's book "No-No Nursery School", and another is based on the picture book "Treasure Hunting".</p>
+        <button onclick="window.location.href='artikel1.html'">Show More</button>
+        </div>
+        <h1>"The Boy and the Heron Part 3: Background Art"</h1>
+        <hr>
+        <div class="foto">
+            <img src="https://www.ghibli-museum.jp/en/images/kimitatihadouikiruka3kouki.jpg" alt="">
+            <p>"Background Art" is the finale of a three-part exhibition featuring the hand-drawn drawings created for the feature-length animated film "The Boy and the Heron." If it is the animation (drawing) that brings the characters to life, then it is the background art that creates the world in which the characters live.</p>
+            <button onclick="window.location.href='artikel2.html'">Show More</button>
+        </div>
+        <h1>"Future Boy Conan"</h1>
+        <hr>
+        <div class="foto">
+            <img src="https://www.ghibli-museum.jp/en/images/20220905konan_poster.jpg" alt="">
+            <p>One of the characteristics of the works of film director Hayao Miyazaki is that "when you finish watching them, you find yourself a little more energized than before". Drawn into a vivid world of the protagonist, the film evokes the wishes and longings that are hidden within the viewer.</p>
+            <button onclick="window.location.href='artikel3.html'">Show More</button>
+        </div>
+    </div>
+<footer>
+  <div id="tokyo-clock">Tokyo Time: <span id="tokyo"></span></div>
+  <script>
+  function updateTokyoTime() {
+    const now = new Date();
+  document.getElementById("tokyo").innerText = now.toLocaleTimeString("ja-JP", {
+    timeZone: "Asia/Tokyo",});
+  }
+  setInterval(updateTokyoTime, 1000);
+  updateTokyoTime();
+  </script>
+  <p>&copy; 2025 Ghibli Museum | Imelda Setia Putri</p>
+</footer>
+</body>
+</html>

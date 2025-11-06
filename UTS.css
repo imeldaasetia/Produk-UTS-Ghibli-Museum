@@ -1,0 +1,339 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Marcellus&display=swap');
+
+body{
+  font-family: 'Poppins', sans-serif;
+  background-color: #dcf0fb;
+  margin: 0;
+  padding: 0;
+}
+h1{
+  font-family: 'Marcellus', serif;
+}
+h3{
+  color: #033954;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+/*HOME*/
+.home{
+  background-image: url(images/museumghibli.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 80px;
+  font-size: 18px;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+nav{
+  background-color:#7fe0e8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 3px solid#d1f6f7;
+  position: sticky;
+  top: 0;
+}
+nav a{
+  text-decoration: none;
+  color: #194b95;
+  margin: 0 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+nav a:hover{
+  color: #ffffff;
+}
+.nav-logo img{
+  height: 40px;
+  width: auto;
+}
+.dropdown{
+  position: relative;
+  display: inline-block;
+}
+.dropbtn{
+  background-color: transparent;
+  border: none;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  color: #194b95;
+  cursor: pointer;
+  padding: 8px 12px;
+}
+.dropdown-content{
+  display: none;
+  position: absolute;
+  background-color: #ffffff;
+  min-width: 200px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  border-radius: 8px;
+  z-index: 10;
+}
+.dropdown-content a{
+  color: #194b95;
+  padding: 10px 15px;
+  text-decoration: none;
+  display: block;
+}
+.dropdown-content a:hover{
+  background-color: #7fe0e8;
+  color: #ffffff;
+}
+.dropdown:hover .dropdown-content{
+  display: block;
+}
+.dropdown:hover .dropbtn{
+  color: #ffffff;
+}
+button{
+  background-color:#194b95;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover{
+  background-color:#7fe0e8;
+  color: #194b95;
+}
+/* CONTENT MAIN HOME */
+.main{
+  text-align: justify;
+  color: #0f0f10;
+  background-color: rgba(162, 227, 255, 0.5);
+  border-radius: 15px;
+  margin: 30px auto;
+  padding: 20px;
+  max-width: 1000px;
+  line-height: 1.6;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.main h1{
+  color: #194b95;
+  font-size: 32px;
+  margin-top: 40px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+.main hr{
+  border: none;
+  border-top: 2px solid #7fe0e8;
+  width: 60%;
+  margin: 10px auto 30px;
+}
+.foto{
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+.foto img{
+  max-width: 300px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  object-fit: cover;
+}
+.foto p{
+  flex: 1 1 55%;
+  font-size: 16px;
+  color: #222;
+  text-align: justify;
+}
+.foto img:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+}
+/*GALLERY*/
+.gallery{
+  padding: 50px;
+  text-align: center;
+  gap: 5px;
+}
+.gallery-container{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+.gallery-item{
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.gallery-item img{
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+.gallery-item:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+}
+/* REGISTRATION */
+.registration{
+  padding: 20px;
+  text-align: center;
+  color: #194b95;
+}
+.booking-form{
+  max-width: 500px;
+  margin: 0 auto;
+  background-color: rgba(162, 227, 255, 0.5);
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  text-align: left;
+}
+.booking-form label{
+  display: block;
+  margin-top: 15px;
+  font-weight: 600;
+  color: #194b95;
+}
+.booking-form input,
+.booking-form select,
+.booking-form textarea{
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 2px sol
+}
+.booking-form button{
+  width: 100%;
+  margin-top: 25px;
+  background-color: #7fe0e8;
+  color: #194b95;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.booking-form button:hover{
+  background-color: #194b95;
+  color: #ffffff;
+  transform: scale(1.03);
+}
+/* CONTACT */
+.contact{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px 20px;
+  color: #194b95;
+}
+.contact-info p{
+  color: #000000;
+  text-align: justify;
+}
+/* INFO SECTION */
+.contact-info{
+  max-width: 500px;
+  background-color: rgba(162, 227, 255, 0.5);
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  text-align: left;
+  line-height: 1.6;
+}
+.contact-info a{
+  color: #194b95;
+  font-weight: 600;
+  text-decoration: none;
+}
+.contact-info a:hover{
+  color: #7fe0e8;
+  text-decoration: underline;
+}
+.contact-info .note{
+  font-size: 14px;
+  color: #000000;
+  font-style: italic;
+}
+/* FORM SECTION */
+.contact-form{
+  max-width: 500px;
+  background-color: rgba(162, 227, 255, 0.5);
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  text-align: left;
+}
+.contact-form label{
+  display: block;
+  margin-top: 15px;
+  font-weight: 600;
+}
+.contact-form input,
+.contact-form textarea{
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 2px solid #b4e3ee;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: 'Poppins', sans-serif;
+}
+.contact-form button{
+  display: block;
+  width: 100%;
+  margin-top: 25px;
+  background-color: #7fe0e8;
+  color: #194b95;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.contact-form button:hover{
+  background-color: #194b95;
+  color: #ffffff;
+  transform: scale(1.03);
+}
+/* FOOTER */
+footer{
+  background-color: #7fe0e8;
+  color: #194b95;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 15px;
+  border-top: 3px solid#d1f6f7;
+  margin-top: 30px;
+}
+footer a{
+  color: #194b95;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 600;
+}
+footer a:hover{
+  color: #ffffff;
+  text-decoration: underline;
+}
+/* JAVA */
+#tokyo-clock {
+  color: #194b95;
+  margin-left: auto;
+  padding: 10px 20px;
+  font-weight: bold;
+}

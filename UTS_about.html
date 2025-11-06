@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Ghibli Museum</title>
+    <link rel="icon" href="https://www.ghibli-museum.jp/en/img/ticket.png">
+    <link rel="stylesheet" href="UTS.css">
+</head>
+<body>
+  <script src="UTS.js"></script>
+<nav>
+  <div class="nav-logo">
+    <img src="https://www.ghibli-museum.jp/en/img/ticket.png" alt="logo">
+  </div>
+  <a href="index.html">Home</a>
+  <div class="dropdown">
+    <button class="dropbtn" type="button">About ▾</button>
+    <div class="dropdown-content">
+      <a href="UTS_about.html">The Museum</a>
+      <a href="UTS_exhibition.html">Exhibition</a>
+      <a href="UTS_direction.html">Directions & Accessibility</a>
+    </div>
+  </div>
+  <a href="UTS_gallery.html">Gallery</a>
+  <a href="UTS_registration.html">Registration</a>
+  <a href="UTS_contact.html">Contact</a>
+</nav>
+<header class="home">
+  <h1>About The Museum</h1>
+  <p>Learn about the place where Studio Ghibli's imagination comes to life</p>
+  <br>
+</header>
+  <div class="main">
+    <h1>The Museum</h1>
+    <hr>
+    <p>The Ghibli Museum (三鷹の森ジブリ美術館, Mitaka no Mori Jiburi Bijutsukan; Mitaka Forest Ghibli Museum) is a museum showcasing the work of the Japanese animation studio Studio Ghibli. It is located in Inokashira Park in Mitaka, a western city within the Tokyo Metropolitan Area, in Japan. The museum combines features of a children's museum, technology museum, and a fine arts museum and is dedicated to the art and technique of animation. Features include a replica of the Catbus from My Neighbor Totoro (1988), a café, bookstore, rooftop garden, and a theater.</p>
+    <h1>Background</h1>
+    <hr>
+    <p>Planning for the museum began in 1998, and construction started in March 2000. The museum officially opened on 1 October 2001. Studio Ghibli director Hayao Miyazaki personally designed the museum, using storyboards similar to those he creates for his films. The design was inspired by European architecture, particularly the hilltop village of Calcata in Italy. The museum features both internal and external spiral staircases made of iron, interior bridges, and balconies that extend throughout the building's height. These architectural elements lead to various exhibits, dead ends, and bridges, reflecting the whimsical and exploratory nature found in Miyazaki's film worlds. Miyazaki intended the building itself to be part of the exhibit, creating an uplifting and relaxing atmosphere that makes visitors feel more enriched upon leaving than when they entered.</p>
+    <p>Photography and video recording are prohibited inside, as the museum is described as a “portal to a storybook world.” The museum's slogan, “Let's get lost together,” embodies Miyazaki's vision for visitors to immerse themselves in his imagination and storytelling. In February 2020, the museum temporarily closed due to the COVID-19 pandemic. It reopened for Mitaka residents in July and fully reopened to the public in September.</p>
+  </div>
+<footer>
+  <div id="tokyo-clock">Tokyo Time: <span id="tokyo"></span></div>
+  <script>
+  function updateTokyoTime() {
+    const now = new Date();
+  document.getElementById("tokyo").innerText = now.toLocaleTimeString("ja-JP", {
+    timeZone: "Asia/Tokyo",});
+  }
+  setInterval(updateTokyoTime, 1000);
+  updateTokyoTime();
+  </script>
+  <p>&copy; 2025 Ghibli Museum | Imelda Setia Putri</p>
+</footer>
+</body>
+</html>

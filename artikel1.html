@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>"The Studio of Yuriko Yamawaki―Treasure from an Artist's Clutter" - Ghibli Museum</title>
+    <link rel="icon" href="https://www.ghibli-museum.jp/en/img/ticket.png">
+    <link rel="stylesheet" href="UTS.css">
+</head>
+<body>
+  <script src="UTS.js"></script>
+<nav>
+  <div class="nav-logo">
+    <img src="https://www.ghibli-museum.jp/en/img/ticket.png" alt="logo">
+  </div>
+  <a href="index.html">Home</a>
+  <div class="dropdown">
+    <button class="dropbtn" type="button">About ▾</button>
+    <div class="dropdown-content">
+      <a href="UTS_about.html">The Museum</a>
+      <a href="UTS_exhibition.html">Exhibition</a>
+      <a href="UTS_direction.html">Directions & Accessibility</a>
+    </div>
+  </div>
+  <a href="UTS_gallery.html">Gallery</a>
+  <a href="UTS_registration.html">Registration</a>
+  <a href="UTS_contact.html">Contact</a>
+</nav>
+<header class="home">
+    <h1>Exhibition</h1>
+    <p>Explore rotating exhibitions that bring Studio Ghibli's stories and characters to life</p>
+    <br>
+</header>
+  <div class="main">
+    <h1>"The Studio of Yuriko Yamawaki―Treasure from an Artist's Clutter"</h1>
+    <h3>Starting on November 19, 2025</h3>
+    <hr>
+    <div class="foto">
+      <img src="https://www.ghibli-museum.jp/en/images/yamawakiyurikoten_250805_350dpi.jpg" alt="">
+      <p>The Ghibli Museum, Mitaka's Saturn Theater screens two short animations based on the original works by Rieko Nakagawa and illustrated by Yuriko Yamawaki.The first one is based on the story, "Whale Hunting", from the children's book "No-No Nursery School", and another is based on the picture book "Treasure Hunting". Moreover, the pair's picture book "The Sky Blue Seed" was also adapted into three 30-second episodes, totaling 90 seconds of animation by Studio Ghibli. These three stories were the works that made director Hayao Miyazaki think, "I absolutely want to turn them into animation." <br><br>This special exhibition recreates the studio of the illustrator Yuriko Yamawaki. Her studio tells a story of an artist's career that began in high school, and is filled with objects that reflect her personality. How did she express the author's imaginary worlds in her art? We will dive into the secret by examining the details of her room. <br><br>The way that Yamawaki poured her overflowing love for children into her work parallels Studio Ghibli's approach to filmmaking. Sisters Rieko Nakagawa and Yuriko Yamawaki, who made a striking debut with "No-No Nursery School" and "Guri and Gura", infused new life into a stagnant postwar world of children's books, just as directors Isao Takahata and Hayao Miyazaki blew a hot wind into the world of Japanese animation. <br><br>Full of high ideals, the work of Yuriko Yamawaki has given many gifts to the world. The Ghibli Museum will showcase them in its original way.We hope you will look forward to it.</p>
+      <button onclick="window.location.href='UTS_exhibition.html'">Go Back</button>
+    </div>
+  </div>
+<footer>
+  <div id="tokyo-clock">Tokyo Time: <span id="tokyo"></span></div>
+  <script>
+  function updateTokyoTime() {
+    const now = new Date();
+  document.getElementById("tokyo").innerText = now.toLocaleTimeString("ja-JP", {
+    timeZone: "Asia/Tokyo",});
+  }
+  setInterval(updateTokyoTime, 1000);
+  updateTokyoTime();
+  </script>
+  <p>&copy; 2025 Ghibli Museum | Imelda Setia Putri</p>
+</footer>
+</body>
+</html>

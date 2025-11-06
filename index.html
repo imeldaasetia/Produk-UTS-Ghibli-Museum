@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ghibli Museum</title>
+    <link rel="icon" href="https://www.ghibli-museum.jp/en/img/ticket.png">
+    <link rel="stylesheet" href="UTS.css">
+</head>
+<body>
+  <script src="UTS.js"></script>
+<nav>
+  <div class="nav-logo">
+    <img src="https://www.ghibli-museum.jp/en/img/ticket.png" alt="logo">
+  </div>
+  <a href="index.html">Home</a>
+  <div class="dropdown">
+    <button class="dropbtn" type="button">About ▾</button>
+    <div class="dropdown-content">
+      <a href="UTS_about.html">The Museum</a>
+      <a href="UTS_exhibition.html">Exhibition</a>
+      <a href="UTS_direction.html">Directions & Accessibility</a>
+    </div>
+  </div>
+  <a href="UTS_gallery.html">Gallery</a>
+  <a href="UTS_registration.html">Registration</a>
+  <a href="UTS_contact.html">Contact</a>
+</nav>
+<header class="home">
+  <h1>Ghibli Museum</h1>
+  <p>Step into the enchanting world of Studio Ghibli</p>
+  <button onclick="sapa()">Explore More</button>
+</header>
+  <br>
+  <div class="main" id="look">
+    <h1>Look! Totoro Is Waiting for Us at the Entrance!</h1>
+    <hr>
+    <p>When you walk along Kichijoji Avenue, in the shade of the tall green trees of Mitaka's Inokashira Park, you come upon a colorful building. Standing in front of a sign that says "Ghibli Museum, Mitaka", a very large Totoro welcomes you at the entrance. When you look through the portholes, soot-black Dust Bunnies are there as well. But this is not the real entrance. Totoro shows you where the real entrance is.</p>
+    <p>Open the door and welcome to wonderland! Every window and lamp is lovingly hand-crafted with beautiful and colorful stained glass using Ghibli characters, pretty plants and flowers, and forest animals. When the sun is shining, the vivid colors of the glass are reflected in splashes of colored light on the stone floors.</p>
+    <h1>Ghibli Original Short Animated Film at the Museum Only!</h1>
+    <hr>
+  <div class="foto">
+    <img src="https://www.ghibli-museum.jp/en/images/welcome02.jpg" alt="">
+    <p>The Saturn Theater is a small theater in the basement of the Museum with only about 80 seats. There you can watch an original short animated feature from Ghibli, which can only be seen in the Museum's theatre. A blue sky and lots of colorful flowers are drawn on the ceiling and walls. When the film ends, the windows open and the sunshine comes in. You can sit on a little red bench or the back of a seat to see the big screen without being blocked.</p>
+  </div>
+    <h1>The Reading Room "TRI HAWKS"</h1>
+    <hr>
+  <div class="foto">
+    <img src="https://www.ghibli-museum.jp/en/images/tri4.jpg" alt="">
+    <p>"TRI HAWKS" (a pun on the name of the city "Mi-taka" — literally 3-hawks — where the museum is located) is the reading room inside the Ghibli Museum. It was created to communicate the Museum's wish to have children see, touch, and feel strange and mysterious things through books.Books which are specially recommended by Hayao Miyazaki and the Museum can be found here for children to browse through freely.</p>
+  </div>
+  <h1>A Towering Pine Marks the Terrace of the Café</h1>
+  <hr>
+  <div class="foto">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHt7vcXIuMW_Q4Jq1-4Q5fKwoc0CEXh_z0oeE4oSTB6GNYXhrWxlSx_bO5PLvo6JlA6FY&usqp=CAU" alt="" width="500px">
+    <p>Surrounded by some of Mitaka's rare red pines and set off against the bright orange wall and red window frames of the building that houses it, the deck of the Straw Hat Café provides you with an open outdoors atmosphere where you can relax and enjoy the natural setting of Inokashira Park. There is a washstand decorated with colorful tiles just to the side of the Café deck so you can wash your hands before mealtime.The Café offers breaded pork cutlets, hot dogs, sweet desserts and beverages which are all handmade in its kitchen and perfect for relaxing after a day of exploring the museum. Experience the changing seasons and enjoy the slow passing of time at the Café.</p>
+  </div>
+  <h1>You'll Find Your Treasure Here</h1>
+  <hr>
+  <div class="foto">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCz33Vn9-_fiCbKm-mCsrtJ6I_gCqcnfunBIp2A8xm6wg-h7Wr0txITX2E_iBPrsAgawk&usqp=CAU" alt="" width="500px">
+    <p>The museum shop "MAMMA AIUTO!" was named after the sky pirates in "Porco Rosso". It means "Mama, help me!" in Italian. Here at this shop, you will find your favorite Studio Ghibli character products along with original Museum gift items. The window displays are filled with things that are pretty, unexpected, and completely out of the ordinary. Spend some time to look around, you might discover something special for yourself.</p>
+  </div>
+    </div>
+<footer>
+  <div id="tokyo-clock">Tokyo Time: <span id="tokyo"></span></div>
+  <script>
+  function updateTokyoTime() {
+    const now = new Date();
+  document.getElementById("tokyo").innerText = now.toLocaleTimeString("ja-JP", {
+    timeZone: "Asia/Tokyo",});
+  }
+  setInterval(updateTokyoTime, 1000);
+  updateTokyoTime();
+  </script>
+  <p>&copy; 2025 Ghibli Museum | Imelda Setia Putri</p>
+</footer>
+</body>
+</html>

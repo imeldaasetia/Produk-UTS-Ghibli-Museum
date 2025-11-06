@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Directions - Ghibli Museum</title>
+    <link rel="icon" href="https://www.ghibli-museum.jp/en/img/ticket.png">
+    <link rel="stylesheet" href="UTS.css">
+</head>
+<body>
+  <script src="UTS.js"></script>
+<nav>
+  <div class="nav-logo">
+    <img src="https://www.ghibli-museum.jp/en/img/ticket.png" alt="logo">
+  </div>
+  <a href="index.html">Home</a>
+  <div class="dropdown">
+    <button class="dropbtn" type="button">About ▾</button>
+    <div class="dropdown-content">
+      <a href="UTS_about.html">The Museum</a>
+      <a href="UTS_exhibition.html">Exhibition</a>
+      <a href="UTS_direction.html">Directions & Accessibility</a>
+    </div>
+  </div>
+  <a href="UTS_gallery.html">Gallery</a>
+  <a href="UTS_registration.html">Registration</a>
+  <a href="UTS_contact.html">Contact</a>
+</nav>
+<header class="home">
+  <h1>Directions & Accessibility</h1>
+  <p>Your guide to reaching the magical world of Studio Ghibli</p>
+  <br>
+</header>
+  <div class="main">
+    <h1>Directions</h1>
+    <hr>
+    <center><img src="https://www.ghibli-museum.jp/en/images/map-en.png" alt="direction" width="800px"></center>
+    <h1>Accessibility</h1>
+    <hr>
+    <center><img src="https://www.ghibli-museum.jp/en/images/floor-map_240819.png" alt="accessibility" width="800px"></center>
+    <h1>Location</h1>
+    <hr>
+    <center><iframe id="location" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.418695108227!2d139.56804927641108!3d35.696138272585374!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018f44b7e028a75%3A0x6b2366ee7b046d92!2sGhibli%20Museum!5e0!3m2!1sen!2sjp!4v1730810730721!5m2!1sen!2sjp" width="600" height="450"></iframe></center>
+  </div>
+<footer>
+  <div id="tokyo-clock">Tokyo Time: <span id="tokyo"></span></div>
+  <script>
+  function updateTokyoTime() {
+    const now = new Date();
+  document.getElementById("tokyo").innerText = now.toLocaleTimeString("ja-JP", {
+    timeZone: "Asia/Tokyo",});
+  }
+  setInterval(updateTokyoTime, 1000);
+  updateTokyoTime();
+  </script>
+  <p>&copy; 2025 Ghibli Museum | Imelda Setia Putri</p>
+</footer>
+</body>
+</html>
